@@ -1,0 +1,9 @@
+# File temporanei di Office e Windows
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Backup e file di lavoro CATIA
+*.bak
+*.CATSettings
