@@ -19,9 +19,7 @@ Il modello comprende un palo di sostegno, una traversa e due rotori uguali. Ogni
 | `docs/note_modellazione_pala.pdf` | Note del docente sulla pala fatta con Solido multisezione |
 | `docs/SEA_Turbine_skeleton_e_compiti.pdf` | Struttura di prodotto con codici ST4 e divisione del lavoro tra i 4 membri |
 | `dati/profili_pala.xlsx` | Punti X, Y, Z dei 6 profili NACA della pala (fogli S1–S6) |
-| `CATIA/000_Assieme/` | Assieme principale e skeleton generale (ST4-000, ST4-001) |
-| `CATIA/100_Struttura/` | Palo e traversa (ST4-1xx) |
-| `CATIA/200_Rotore/` | Sottoassieme rotore, skeleton rotore e i suoi componenti (ST4-2xx) |
+| `CATIA/modelli/` | Tutti i file CATIA del modello (CATProduct e CATPart), nella stessa cartella |
 
 ## Struttura di prodotto
 
